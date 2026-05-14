@@ -1,0 +1,66 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header {
+    display: flex;
+    justify-content: center;
+    background-color: blue;
+    padding: 20px;
+}
+main {
+    display: flex;
+    gap: 10px;
+    flex-direction: row;
+}
+#Izquierda {
+    display: flex; 
+    flex-direction: column;
+    gap: 10px;
+    flex: 3;
+}
+#ArribaIzq123 {
+    display: flex; 
+    flex-direction: row;
+    flex: 2;
+    justify-content: space-between;
+}
+article{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    flex: 1;
+    background-color: pink; 
+}
+aside {
+    display: flex; 
+    flex-direction: column;
+    flex: 2;
+}
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: orange;
+    padding: 20px;
+}
+section {
+    display: flex;
+    background-color: red;
+    justify-content: center;
+}
+#Cuatro {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+}
+#Derecha {
+    display: flex; 
+    flex-direction: column;
+    gap: 10px;
+    flex: 2;
+    align-items: center;
+    background-color: greenyellow;
+}
+
+
